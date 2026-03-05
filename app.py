@@ -8,7 +8,7 @@ st.title("🚀 AI-Powered Resume & Portfolio Builder")
 st.write("Generate a tailored resume in seconds using Generative AI.")
 
 # Sidebar for API Key (Keep it secure)
-api_token = st.sidebar.text_input("Enter Hugging Face Token", type="password")
+api_token = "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"
 
 # Input Form
 with st.container():
